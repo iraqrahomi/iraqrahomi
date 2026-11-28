@@ -1,25 +1,23 @@
-<h1 align="center">🧠 RISK is my mindset.</h1>
+# Abdualrahmin Ibrahim (@iraqrahomi)
 
-<p align="center">
-  <strong>Cybersecurity Student 🇮🇶 | OSINT & Threat Hunter</strong><br>
-  Focused on ethical hacking, Linux, and intelligence tools.
-</p>
+**Cybersecurity student from Iraq building tools for security monitoring, defensive assessment, and open-source intelligence (OSINT).**
 
----
+طالب أمن سيبراني من العراق. أعمل على أتمتة متابعة التهديدات، وفحص إعدادات الحماية، وتجهيز أدوات الاستخبارات مفتوحة المصدر.
 
-### 🔧 Tools I work with:
-- 🕵️ Sherlock, Maigret, Spiderfoot  
-- 🐚 Bash, Python, Linux  
-- 📦 Custom scripts: `RISK.sh`, `intel-track.sh`
+## Featured projects
 
----
+| Project | What it does |
+| --- | --- |
+| [RAHOMI Cyber Radar](https://github.com/iraqrahomi/RAHOMI-CYBER-RADAR) | Sends Arabic and English cybersecurity news digests to Telegram, with filters for vulnerability and ransomware news. |
+| [RAHOMI Threat Hunter CLI](https://github.com/iraqrahomi/rahomi-threat-hunter-cli) | Checks HTTP security headers and common ports during authorized assessments, with results stored in SQLite. |
+| [RISK OSINT Installer](https://github.com/iraqrahomi/risk-osint-installer) | Automates the setup of OSINT tools on Debian-based Linux distributions using Bash. |
 
-### 📂 Featured Project:
-> 🔗 [`RISK.sh`](https://github.com/CyberRahomi/risk-osint-installer)
+## Technical focus
 
----
+- **Security monitoring** — threat news collection, filtering, and alert delivery
+- **Defensive assessment** — HTTP security headers and basic exposure checks
+- **OSINT and automation** — Linux, Python, Bash, SQLite, and GitHub Actions
 
-### 📫 Connect:
-- IG: [@CyberRahomi](https://instagram.com/1.ee3)
-- TG: [@CyberRahomi](https://t.me/qq_9q)
-- GitHub: [CyberRahomi](https://github.com/iraqrahomi)
+## Connect
+
+[Telegram](https://t.me/qq_9q) · [Instagram](https://instagram.com/1.ee3)
