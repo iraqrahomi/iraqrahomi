@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">Abdulrahman Ibrahim — Rahomi</title><desc id="desc">Cybersecurity student and practical tool builder from Iraq. A navy and turquoise identity with an abstract network and shield.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2=".7"><stop stop-color="#07101f"/><stop offset=".58" stop-color="#0d1b2d"/><stop offset="1" stop-color="#0d2e35"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#51e0cd" stop-opacity=".18"/><stop offset="1" stop-color="#51e0cd" stop-opacity="0"/></radialGradient>
+ <linearGradient id="shield" x2=".8" y2="1"><stop stop-color="#5de7cf" stop-opacity=".19"/><stop offset="1" stop-color="#5de7cf" stop-opacity=".02"/></linearGradient>
+ <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#356178" stroke-width=".6" opacity=".22"/></pattern>
+ <clipPath id="round"><rect x="1" y="1" width="1198" height="358" rx="20"/></clipPath>
+</defs>
+<g clip-path="url(#round)">
+ <rect width="1200" height="360" fill="url(#bg)"/>
+ <path d="M760 0h440v360H680Z" fill="url(#grid)"/>
+ <circle cx="963" cy="169" r="225" fill="url(#halo)"/>
+ <path d="M734 0 641 360" stroke="#263b52" stroke-width="1"/>
+ <path d="M745 0 652 360" stroke="#2b4252" stroke-width="1" opacity=".3"/>
+ <rect x="48" y="42" width="4" height="25" rx="2" fill="#51e0cd"/>
+ <text x="67" y="61" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" letter-spacing="5" fill="#71d9c7">RAHOMI</text>
+ <text x="48" y="145" font-family="Arial,Helvetica,sans-serif" font-size="61" font-weight="700" letter-spacing="1" fill="#edf5ff">ABDULRAHMAN</text>
+ <text x="48" y="213" font-family="Arial,Helvetica,sans-serif" font-size="61" font-weight="700" letter-spacing="1" fill="#edf5ff">IBRAHIM</text>
+ <rect x="50" y="237" width="65" height="3" rx="1.5" fill="#51e0cd"/>
+ <text x="48" y="279" font-family="Arial,Helvetica,sans-serif" font-size="22" fill="#9fb6cc">Cybersecurity student. Practical tool builder.</text>
+ <text x="48" y="325" font-family="Arial,Helvetica,sans-serif" font-size="13" letter-spacing="3" fill="#6d8ca8">IRAQ</text>
+ <path d="M127 315v14" stroke="#355269"/>
+ <text x="149" y="325" font-family="Arial,Helvetica,sans-serif" font-size="13" letter-spacing="2" fill="#7b9ab2">NETWORKS  /  AUTOMATION  /  ARABIC RESOURCES</text>
+ <g fill="none" stroke="#4baea5">
+  <circle cx="954" cy="169" r="116" opacity=".22"/>
+  <circle cx="954" cy="169" r="92" opacity=".14" stroke-dasharray="3 10"/>
+  <path d="M954 53v31m0 170v31M838 169h31m170 0h31M872 87l22 22m120 120 22 22M872 251l22-22m120-120 22-22" opacity=".55"/>
+  <path d="m867 110 87 59 91-51m-91 51-28 99m28-99 110 64" stroke-width="1.4" opacity=".7"/>
+ </g>
+ <g stroke="#83e7d1" fill="#102e38"><rect x="848" y="91" width="38" height="38" rx="9"/><rect x="1026" y="99" width="38" height="38" rx="9"/><rect x="907" y="249" width="38" height="38" rx="9"/><rect x="1045" y="214" width="38" height="38" rx="9"/></g>
+ <g fill="none" stroke="#81d4c6" stroke-width="1.5"><path d="M859 104h16v12h-16Zm4 16h8m168-106h14m-14 5h14m-14 5h9M918 261h16v13h-16Zm4 16h8m127-51h14v15h-14Z"/></g>
+ <path d="m954 112 49 20v40c0 32-29 56-49 65-21-9-49-33-49-65v-40Z" fill="url(#shield)" stroke="#6de4ca" stroke-width="2"/>
+ <path d="m934 173 14 14 29-32" fill="none" stroke="#9df3dd" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+ <circle cx="954" cy="53" r="4" fill="#68e3c9"/><circle cx="838" cy="169" r="3" fill="#ae9bfb"/><circle cx="1036" cy="251" r="3" fill="#68e3c9"/>
+</g>
+<rect x="1" y="1" width="1198" height="358" rx="20" fill="none" stroke="#29414f"/>
+</svg>

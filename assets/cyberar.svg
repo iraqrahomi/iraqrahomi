@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="300" viewBox="0 0 800 300" role="img" aria-labelledby="title desc">
+<title id="title">CyberAr</title><desc id="desc">Illustrated Arabic cybersecurity learning resources, organised as a learning path, reading material and practical tools.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0a1b2b"/><stop offset="1" stop-color="#123f43"/></linearGradient><radialGradient id="g"><stop stop-color="#58dcc7" stop-opacity=".18"/><stop offset="1" stop-color="#58dcc7" stop-opacity="0"/></radialGradient></defs>
+<rect x="1" y="1" width="798" height="298" rx="16" fill="url(#bg)" stroke="#315a61"/>
+<circle cx="625" cy="120" r="190" fill="url(#g)"/>
+<text x="40" y="67" font-family="Arial,sans-serif" font-size="14" letter-spacing="3" fill="#79c9bc">LEARN THROUGH PRACTICE</text>
+<text x="38" y="150" font-family="Arial,sans-serif" font-size="66" font-weight="700" fill="#ebf6fb">CyberAr</text>
+<text x="40" y="191" font-family="Arial,sans-serif" font-size="23" fill="#a8c8d1">Security learning in Arabic.</text>
+<path d="M40 236h53" stroke="#5de0c6" stroke-width="3" stroke-linecap="round"/>
+<g transform="translate(500,54)" fill="none" stroke-linejoin="round">
+ <path d="m20 60 106-27 102 46-110 31Z" fill="#163c4c" stroke="#528895"/>
+ <path d="M20 60v114l98 46 110-33V79M118 110v110" fill="#102c3c" stroke="#528895"/>
+ <path d="m33 76 71 32v92l-71-33Zm101 42 78-23v80l-78 24Z" fill="#1f4f59" stroke="#6cd3bf"/>
+ <path d="m44 97 45 20m-45-4 45 20m-45-4 36 16m56-12 54-17m-54 33 54-17m-54 33 44-14" stroke="#a4e5d3" opacity=".6"/>
+ <path d="M125 15v26M246 133h26M-5 112h-20" stroke="#62c9b6"/>
+ <circle cx="125" cy="10" r="4" fill="#65e2c5" stroke="none"/><circle cx="276" cy="133" r="4" fill="#65e2c5" stroke="none"/>
+</g>
+</svg>
